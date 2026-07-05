@@ -1,0 +1,90 @@
+name: Bug report
+description: Report a gameplay bug, crash, or visual issue in Grim Hand.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test **Grim Hand**! Please fill in as much as you can — the more detail, the faster it gets fixed.
+        Before filing, quickly search existing issues to see if someone already reported the same thing.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. What went wrong?
+      placeholder: "The game froze when I played the sword card against the goblin leader..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps so we can make the bug happen ourselves.
+      placeholder: |
+        1. Start a new run
+        2. Reach the first goblin fight
+        3. Play the sword card on the leader
+        4. Game freezes
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: "The leader should take damage and the enemy turn should start."
+    validations:
+      required: true
+
+  - type: input
+    id: build
+    attributes:
+      label: Build / version number
+      description: Shown on the main menu or settings screen (e.g. "48").
+      placeholder: "48"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Windows
+        - iOS
+        - Other (note in description)
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / OS
+      description: Phone model or PC + OS version.
+      placeholder: "Samsung Galaxy S21, Android 14"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or video
+      description: Drag an image or video here if you have one. A screenshot of the bug is hugely helpful.
+      placeholder: "Paste or drag your screenshot here."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+    validations:
+      required: false
